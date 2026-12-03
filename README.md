@@ -4,7 +4,7 @@
 
 There isn't much here for now. Sorry. Work in progress.<br>
 
-This is a porting project. It seeks to bring the works of the latest attempt at ponystation into a newer, more modern build of tgstation, **and nothing more.**<br>
+This is a porting project. It seeks to bring [the works](https://github.com/RonieReinwright/Ponystation13_legacy), both mine and others, of [the latest attempt](https://github.com/tiiktaaaliik/Ponystation13) at ponystation (that I personally know of, at the time of writing this readme) in space station 13 into a newer, more modern build of tgstation, **and nothing more.**<br>
 This isn't something that I seek to _actively_ maintain, if at all, either.<br>
 We're in for a long haul, but eventually it will be up to ***you*** to do whatever you want.<br>
 Or not.
